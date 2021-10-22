@@ -6,7 +6,7 @@ ibmcloud ce project select -n ocelot-ira-test
 ```
 - Sample output:
 ```bash
-❯ ic ce project select -n ocelot-ira-test
+❯ ibmcloud ce project select -n ocelot-ira-test
 Selecting project 'ocelot-ira-test'...
 OK
 ```
@@ -17,7 +17,7 @@ ibmcloud ce project current
 ```
 Sample output:
 ```bash
-❯ ic ce project current
+❯ ibmcloud ce project current
 Getting the current project context...
 OK
 
@@ -33,7 +33,7 @@ Environment Variable:  export KUBECONFIG="/Users/isaias/.bluemix/plugins/code-en
 ❯ export KUBECONFIG="/Users/isaias/.bluemix/plugins/code-engine/ocelot-ira-test-8d9fbed7-a7a7-4f11-9c55-00000000.yaml"
 ```
 
-* Connect kubectl to Code-engine cluster
+4. Connect kubectl to Code-engine cluster
 Command:
 ```bash
 export KUBECONFIG="/Users/isaias/.bluemix/plugins/code-engine/ocelot-ira-test-8d9fbed7-a7a7-4f11-9c55-00000000.yaml"
