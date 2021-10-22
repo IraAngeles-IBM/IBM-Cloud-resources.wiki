@@ -59,3 +59,32 @@ Command:
 ```
 kubectl delete pod <name of pod>
 ```
+* Display pod status or events<br/>
+Command:
+```
+kubectl describe pod <name of pod>
+```
+Sample output:
+```
+❯ kubectl describe pod account-management-service-00012-deployment-65bd7688c4-hqksk
+Name:         account-management-service-00012-deployment-65bd7688c4-hqksk
+Namespace:    c87fptli0uc
+Priority:     0
+Node:         192.168.0.18/192.168.0.18
+Start Time:   Fri, 22 Oct 2021 13:41:27 +0800
+.
+.
+.
+Node-Selectors:  ibm-cloud.kubernetes.io/worker-pool-name=codeengine-user-bx2-16x64
+Tolerations:     codeengine.cloud.ibm.com/node-restriction-worker-pool-name=codeengine-user-bx2-16x64:NoSchedule
+                 node.kubernetes.io/not-ready:NoExecute op=Exists for 600s
+                 node.kubernetes.io/unreachable:NoExecute op=Exists for 600s
+Events:
+  Type     Reason     Age                From               Message
+  ----     ------     ----               ----               -------
+  Normal   Scheduled  90s                default-scheduler  Successfully assigned c87fptli0uc/account-management-service-00012-deployment-65bd7688c4-hqksk to 192.168.0.18
+  Normal   Pulled     89s                kubelet            Container image "icr.io/obs/codeengine/istio/proxyv2:1.11.1-rc4" already present on machine
+  Normal   Created    89s                kubelet            Created container istio-proxy
+  Normal   Started    88s                kubelet            Started container istio-proxy
+  Normal   Pulled     84s                kubelet            Container image "icr.io/obs/codeengine/knative-serving/knative.dev/serving/cmd/queue:v0.24.0-rc2@sha256:a0f7181ab8dedbc0f798665d561a6bdd57e6fa3d6e96640a12e23721ba8719e5" already present on machine
+```
