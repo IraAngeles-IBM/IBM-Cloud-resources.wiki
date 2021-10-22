@@ -54,7 +54,7 @@ app-ce-ocelot-00001-deployment-56c486d8f6-kw7jd                3/3     Running  
 icos-00004-deployment-6f54b87b8b-xjwk2                         3/3     Running            0          7d8h
 ocelot-api-gateway-00020-deployment-7c56467b7b-q4ll9           3/3     Running            0          6d22h
 ```
-* Restart a pod<br/>
+* Restart a pod<br/> (ensure image is available in repository before deleting the pod)
 Command:
 ```
 kubectl delete pod <name of pod>
