@@ -10,7 +10,7 @@ ibmcloud ce project select -n ocelot-ira-test
 Selecting project 'ocelot-ira-test'...
 OK
 ```
-3. Get current project details
+3. Get current project details<br/>
 Commnad:
 ```bash
 ibmcloud ce project current
@@ -33,12 +33,12 @@ Environment Variable:  export KUBECONFIG="/Users/isaias/.bluemix/plugins/code-en
 ❯ export KUBECONFIG="/Users/isaias/.bluemix/plugins/code-engine/ocelot-ira-test-8d9fbed7-a7a7-4f11-9c55-00000000.yaml"
 ```
 
-4. Connect kubectl to Code-engine cluster
+4. Connect kubectl to Code-engine cluster<br/>
 Command:
 ```bash
 export KUBECONFIG="/Users/isaias/.bluemix/plugins/code-engine/ocelot-ira-test-8d9fbed7-a7a7-4f11-9c55-00000000.yaml"
 ```
-* To check if connected get existing pods in cluster
+* To check if connected get existing pods in cluster<br/>
 Command:
 ```
 kubectl get pods
@@ -53,4 +53,9 @@ account-management-service-00013-deployment-c9b89bccf-v928f    1/3     ImagePull
 app-ce-ocelot-00001-deployment-56c486d8f6-kw7jd                3/3     Running            0          7d8h
 icos-00004-deployment-6f54b87b8b-xjwk2                         3/3     Running            0          7d8h
 ocelot-api-gateway-00020-deployment-7c56467b7b-q4ll9           3/3     Running            0          6d22h
+```
+* Restart a pod<br/>
+Command:
+```
+kubectl delete pod <name of pod>
 ```
