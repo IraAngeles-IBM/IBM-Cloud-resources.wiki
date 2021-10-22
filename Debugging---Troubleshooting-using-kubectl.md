@@ -1,22 +1,22 @@
 * Login to IBM Cloud account
 * Select Code-engine project
 <br/>Command:
-```shell
+```bash
 ibmcloud ce project select -n ocelot-ira-test
 ```
 Sample output:
-```
+```bash
 ❯ ic ce project select -n ocelot-ira-test
 Selecting project 'ocelot-ira-test'...
 OK
 ```
 * Get current project details
 Commnad:
-```
+```bash
 ibmcloud ce project current
 ```
 Sample output:
-```
+```bash
 ❯ ic ce project current
 Getting the current project context...
 OK
@@ -35,7 +35,7 @@ Environment Variable:  export KUBECONFIG="/Users/isaias/.bluemix/plugins/code-en
 
 * Connect kubectl to Code-engine cluster
 Command:
-```
+```bash
 export KUBECONFIG="/Users/isaias/.bluemix/plugins/code-engine/ocelot-ira-test-8d9fbed7-a7a7-4f11-9c55-00000000.yaml"
 ```
 * To check if connected get existing pods in cluster
