@@ -1,5 +1,5 @@
-* Login to IBM Cloud account
-* Select Code-engine project<br/>
+1. Login to IBM Cloud account
+2. Select Code-engine project<br/>
 - Command:
 ```
 ibmcloud ce project select -n ocelot-ira-test
@@ -10,7 +10,7 @@ ibmcloud ce project select -n ocelot-ira-test
 Selecting project 'ocelot-ira-test'...
 OK
 ```
-* Get current project details
+3. Get current project details
 Commnad:
 ```bash
 ibmcloud ce project current
