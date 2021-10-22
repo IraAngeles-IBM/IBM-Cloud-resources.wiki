@@ -5,6 +5,7 @@
 ```bash
 ibmcloud ce project select -n ocelot-ira-test
 ```
+```
 Sample output:
 ```bash
 ❯ ic ce project select -n ocelot-ira-test
