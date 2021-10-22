@@ -1,7 +1,7 @@
 * Login to IBM Cloud account
 * Select Code-engine project
 <br/>Command:
-```
+```shell
 ibmcloud ce project select -n ocelot-ira-test
 ```
 Sample output:
