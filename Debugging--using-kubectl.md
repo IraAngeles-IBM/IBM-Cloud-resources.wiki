@@ -84,9 +84,6 @@ account-management-service-00013-deployment-c9b89bccf-v928f    1/3     ImagePull
 app-ce-ocelot-00001-deployment-56c486d8f6-kw7jd                3/3     Running            0          10d
 icos-00004-deployment-6f54b87b8b-xjwk2                         3/3     Running            0          10d
 ocelot-api-gateway-00020-deployment-7c56467b7b-4bxlr           3/3     Running            0          48s
-.
-.
-.
 ```
 * Display pod status or events<br/>
 Command:
