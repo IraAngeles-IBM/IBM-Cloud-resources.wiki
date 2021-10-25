@@ -44,11 +44,11 @@ export KUBECONFIG="/Users/isaias/.bluemix/plugins/code-engine/ocelot-ira-test-8d
 ```
 * To check if connected get existing pods in cluster<br/>
 Command:
-```
+```bash
 kubectl get pods
 ```
 Sample output
-```
+```bash
 ❯ kubectl get pods
 NAME                                                           READY   STATUS             RESTARTS   AGE
 account-management-service-00012-deployment-65bd7688c4-lb84m   1/3     ImagePullBackOff   992        7d8h
@@ -60,16 +60,16 @@ ocelot-api-gateway-00020-deployment-7c56467b7b-q4ll9           3/3     Running  
 ```
 * Restart a pod (ensure image is available in repository before deleting the pod)<br/>
 Command:
-```
+```bash
 kubectl delete pod <name of pod>
-```
+```bash
 * Display pod status or events<br/>
 Command:
-```
+```bash
 kubectl describe pod <name of pod>
 ```
 Sample output:
-```
+```bash
 ❯ kubectl describe pod account-management-service-00012-deployment-65bd7688c4-hqksk
 Name:         account-management-service-00012-deployment-65bd7688c4-hqksk
 Namespace:    c87fptli0uc
