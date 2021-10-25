@@ -1,4 +1,4 @@
-1. Go to **Delivery Pipeline**
+1. Go to **Delivery Pipeline**<br/>
 ![Delivery pipeline](https://raw.githubusercontent.com/IraAngeles-IBM/code-engine-wiki/main/delivery_pipeline.png)
 2. In the **Environment properties** add or edit the following properties:<br/>
 a. repository<br/>
