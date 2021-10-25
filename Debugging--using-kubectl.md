@@ -6,7 +6,7 @@ ibmcloud login -g Default
 2. Select Code-engine project<br/>
 - Command:
 ```
-ibmcloud ce project select -n ocelot-ira-test
+ibmcloud ce project select -n <project name>
 ```
 - Sample output:
 ```bash
@@ -38,7 +38,7 @@ Environment Variable:  export KUBECONFIG="/Users/isaias/.bluemix/plugins/code-en
 ```
 
 4. Connect kubectl to Code-engine cluster<br/>
-Command:
+Command: Copy the export KUBECONFIG command provided above.
 ```bash
 export KUBECONFIG="/Users/isaias/.bluemix/plugins/code-engine/ocelot-ira-test-8d9fbed7-a7a7-4f11-9c55-00000000.yaml"
 ```
