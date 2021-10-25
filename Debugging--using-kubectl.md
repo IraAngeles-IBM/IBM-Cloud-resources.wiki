@@ -4,11 +4,11 @@ ibmcloud login -g Default
 ```
 
 2. Select Code-engine project<br/>
-- Command:
+Command:
 ```
 ibmcloud ce project select -n <project name>
 ```
-- Sample output:
+Sample output:
 ```bash
 ❯ ibmcloud ce project select -n ocelot-ira-test
 Selecting project 'ocelot-ira-test'...
