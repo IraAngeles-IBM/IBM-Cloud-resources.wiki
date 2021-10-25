@@ -1,4 +1,8 @@
 1. Login to IBM Cloud account
+```bash
+ibmcloud login -g Default
+```
+
 2. Select Code-engine project<br/>
 - Command:
 ```
