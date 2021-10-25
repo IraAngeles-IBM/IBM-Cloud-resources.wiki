@@ -68,6 +68,15 @@ Sample output:
 ❯ kubectl delete pod ocelot-api-gateway-00020-deployment-7c56467b7b-q4ll9
 pod "ocelot-api-gateway-00020-deployment-7c56467b7b-q4ll9" deleted
 ❯ kubectl get pods
+NAME                                                           READY   STATUS              RESTARTS   AGE
+account-management-service-00012-deployment-65bd7688c4-hqksk   1/3     ImagePullBackOff    382        2d20h
+account-management-service-00013-deployment-5cfb4b7569-2hl8c   1/3     ImagePullBackOff    1392       10d
+account-management-service-00013-deployment-c9b89bccf-v928f    1/3     ImagePullBackOff    1386       10d
+app-ce-ocelot-00001-deployment-56c486d8f6-kw7jd                3/3     Running             0          10d
+icos-00004-deployment-6f54b87b8b-xjwk2                         3/3     Running             0          10d
+ocelot-api-gateway-00020-deployment-7c56467b7b-q4ll9           2/3     Terminating         0          4m24s
+ocelot-api-gateway-00020-deployment-7c56467b7b-4bxlr           0/3     ContainerCreating   0          10s
+❯ kubectl get pods
 NAME                                                           READY   STATUS             RESTARTS   AGE
 account-management-service-00012-deployment-65bd7688c4-hqksk   1/3     ImagePullBackOff   382        2d20h
 account-management-service-00013-deployment-5cfb4b7569-2hl8c   1/3     ImagePullBackOff   1391       10d
@@ -75,6 +84,9 @@ account-management-service-00013-deployment-c9b89bccf-v928f    1/3     ImagePull
 app-ce-ocelot-00001-deployment-56c486d8f6-kw7jd                3/3     Running            0          10d
 icos-00004-deployment-6f54b87b8b-xjwk2                         3/3     Running            0          10d
 ocelot-api-gateway-00020-deployment-7c56467b7b-4bxlr           3/3     Running            0          48s
+.
+.
+.
 ```
 * Display pod status or events<br/>
 Command:
