@@ -1,4 +1,4 @@
-# Welcome to the code-engine-wiki wiki!
+# Welcome to the code-engine-resources wiki!
 
 Repository for Code-engine related documentation.
 
