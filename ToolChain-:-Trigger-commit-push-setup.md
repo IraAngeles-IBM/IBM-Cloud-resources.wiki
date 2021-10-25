@@ -8,8 +8,8 @@ Sample display:<br/><br/>
 3. In the ci-pipeline Configuration, set the following parameters:<br/>
 a. Repository<br/>
 b. Branch<br/>
-c. EventListener to github-commit<br/>
-d. Enable the commit-push trigger and **Save**<br/>
+c. EventListener to github-commit <br/>
+d. Enable the commit-push trigger and **Save** <br/>
 Sample display:<br/><br/>
 ![ci-pipeline configuration](https://raw.githubusercontent.com/IraAngeles-IBM/code-engine-wiki/main/trigger-commit-push.png)
 
