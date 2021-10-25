@@ -62,7 +62,7 @@ ocelot-api-gateway-00020-deployment-7c56467b7b-q4ll9           3/3     Running  
 Command:
 ```bash
 kubectl delete pod <name of pod>
-```bash
+```
 * Display pod status or events<br/>
 Command:
 ```bash
