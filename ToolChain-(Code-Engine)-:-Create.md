@@ -8,7 +8,7 @@ c. Select **Clone** in the Repository type<br/>
 d. Enter the GitHub **Source repository URL**<br/><br/>
 Sample GUI display:<br/>
 ![Git Repos and Issue Tracking](https://raw.githubusercontent.com/IraAngeles-IBM/code-engine-wiki/main/create_gui_1.png)
-## 4. go to **Delivery Pipeline** tab<br/>
+## 4. Go to **Delivery Pipeline** tab<br/>
 a. Enter **api-key** in IBM Cloud API key or click on the **NEW +** button<br/>
 b. Enter the target **Code Engine Project**<br/><br/>
 Sample GUI display:<br/>
