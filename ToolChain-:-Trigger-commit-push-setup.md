@@ -5,7 +5,7 @@ a. Resource type : Existing<br/>
 b. Repository URL<br/><br/>
 Sample display:<br/>
 ![Configure GitHub](https://github.com/IraAngeles-IBM/code-engine-wiki/blob/main/configure-github.png)
-3. In the ci-pipeline Configuration, set the following parameters:<br/>
+3. In the ci-pipeline Configuration, set the following parameters in the **Triggers** section:<br/>
 a. Repository<br/>
 b. Branch<br/>
 c. EventListener to github-commit <br/>
