@@ -1,10 +1,10 @@
-1. Login to IBM Cloud account<br/>
+## 1. Login to IBM Cloud account<br/>
 Command:
 ```bash
 ibmcloud login -g Default
 ```
 
-2. Select Code-engine project<br/>
+## 2. Select Code-engine project<br/>
 Command:
 ```
 ibmcloud ce project select -n <project name>
@@ -15,7 +15,7 @@ Sample output:
 Selecting project 'ocelot-ira-test'...
 OK
 ```
-3. Get current project details<br/>
+## 3. Get current project details<br/>
 Commnad:
 ```bash
 ibmcloud ce project current
@@ -38,7 +38,7 @@ Environment Variable:  export KUBECONFIG="/Users/isaias/.bluemix/plugins/code-en
 ❯ export KUBECONFIG="/Users/isaias/.bluemix/plugins/code-engine/ocelot-ira-test-8d9fbed7-a7a7-4f11-9c55-00000000.yaml"
 ```
 
-4. Connect kubectl to Code-engine cluster<br/>
+## 4. Connect kubectl to Code-engine cluster<br/>
 Command: Copy the export KUBECONFIG command provided above.
 ```bash
 export KUBECONFIG="/Users/isaias/.bluemix/plugins/code-engine/ocelot-ira-test-8d9fbed7-a7a7-4f11-9c55-00000000.yaml"
@@ -59,7 +59,7 @@ app-ce-ocelot-00001-deployment-56c486d8f6-kw7jd                3/3     Running  
 icos-00004-deployment-6f54b87b8b-xjwk2                         3/3     Running            0          7d8h
 ocelot-api-gateway-00020-deployment-7c56467b7b-q4ll9           3/3     Running            0          6d22h
 ```
-* Restart a pod (ensure image is available in repository before deleting the pod)<br/>
+## * Restart a pod (ensure image is available in repository before deleting the pod)<br/>
 Command:
 ```bash
 kubectl delete pod <name of pod>
@@ -86,7 +86,7 @@ app-ce-ocelot-00001-deployment-56c486d8f6-kw7jd                3/3     Running  
 icos-00004-deployment-6f54b87b8b-xjwk2                         3/3     Running            0          10d
 ocelot-api-gateway-00020-deployment-7c56467b7b-4bxlr           3/3     Running            0          48s
 ```
-* Display pod status or events<br/><br/>
+## * Display pod status or events<br/><br/>
 Command:
 ```bash
 kubectl describe pod <name of pod>
