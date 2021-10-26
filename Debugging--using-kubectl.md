@@ -1,4 +1,5 @@
-1. Login to IBM Cloud account
+1. Login to IBM Cloud account<br/>
+Command:
 ```bash
 ibmcloud login -g Default
 ```
