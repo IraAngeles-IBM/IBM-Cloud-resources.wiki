@@ -1,6 +1,6 @@
-# Welcome to the code-engine-resources wiki!
+# Welcome to the IBM Cloud resources wiki!
 
-Repository for Code-engine related documentation.
+Repository for IBM Cloud related documentation and resources.
 
 [Getting started with IBM Cloud Code Engine](https://cloud.ibm.com/docs/codeengine)
 
