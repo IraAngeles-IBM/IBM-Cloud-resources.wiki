@@ -2,7 +2,7 @@
 
 Repository for IBM Cloud related documentation and resources.
 
-[Getting started with IBM Cloud Code Engine](https://cloud.ibm.com/docs/codeengine)</br>
+[Getting started with IBM Cloud Code Engine](https://cloud.ibm.com/docs/codeengine)<br/>
 [IBM Cloud Monitoring](https://cloud.ibm.com/docs/monitoring?topic=monitoring-getting-started)
 
 ## Prerequisites:
