@@ -1,6 +1,6 @@
 ## [IBM Cloud Monitoring Concepts](https://cloud.ibm.com/docs/monitoring?topic=monitoring-monitoring) 
 
-## 1. Launch IBM Cloud monitoring from Code Engine and click on the **Create Custom Dashboard** at the upper right hand menue
+## 1. Launch IBM Cloud monitoring from Code Engine and click on the **Create Custom Dashboard** at the upper right hand menu
 
 ![monitor_dashboard.png](https://raw.githubusercontent.com/IraAngeles-IBM/IBM-Cloud-resources/main/images/monitor_dashboard.png)
 
