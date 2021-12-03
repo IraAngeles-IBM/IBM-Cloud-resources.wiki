@@ -1,4 +1,4 @@
-## 1. Select category from Dashboard and in the **Kebab** menu select **Create Alert**
+## 1. Select category from [Dashboard](https://github.com/IraAngeles-IBM/IBM-Cloud-resources/wiki/Code-Engine-Monitoring:-Create-Dashboard) and in the **Kebab** menu select **Create Alert**
 
 ![alert-create.png](https://raw.githubusercontent.com/IraAngeles-IBM/IBM-Cloud-resources/main/images/alert-create.png)
 
