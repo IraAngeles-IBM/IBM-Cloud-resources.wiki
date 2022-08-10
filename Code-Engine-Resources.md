@@ -4,6 +4,8 @@
 
 [Getting started with IBM Cloud Code Engine](https://cloud.ibm.com/docs/codeengine?topic=codeengine-getting-started)
 
+[Run an application on a managed serverless platform](https://developer.ibm.com/articles/ibm-cloud-code-engine-run-application-on-managed-serverless-platform/)
+
 [Blog](https://developer.ibm.com/blogs/cloud-made-easy/)
 
 ## Tutorials
