@@ -2,7 +2,7 @@
 
 Repository for IBM Cloud related documentation and resources.
 
-[Getting started with IBM Cloud Code Engine](https://cloud.ibm.com/docs/codeengine)<br/>
+[IBM Cloud Code Engine Resources](https://github.com/IraAngeles-IBM/IBM-Cloud-resources/wiki/Code-Engine-Resources)<br/>
 [IBM Cloud Monitoring](https://cloud.ibm.com/docs/monitoring?topic=monitoring-getting-started)<br/>
 [Red Hat OpenShift Trial](https://www.redhat.com/en/technologies/cloud-computing/openshift/try-it?intcmp=7013a000002D1gVAAS)
 
