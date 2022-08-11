@@ -11,7 +11,11 @@
 [Tutorial Library for Code Engine](https://cloud.ibm.com/docs?tab=tutorials&tags=codeengine&page=1&pageSize=20)<br/>
 [Code Engine Examples - Application, Jobs](https://github.com/IBM/CodeEngine)
 
-## Video
+## Videos
 
 [Intro to IBM Cloud Code Engine](https://youtu.be/ZIP8uU3fPE4)<br/>
 [KubeCon: What Happened to the Promise of Cloud Computing?](https://www.youtube.com/watch?v=koCNZabbt6Q)
+
+## Getting help
+
+[Slack #code-engine](https://ibm-cloud-success.slack.com/archives/C014051FRCG)
