@@ -9,6 +9,7 @@
 
 [Deploy a Microservices App to IBM Cloud Code Engine](https://developer.ibm.com/patterns/deploy-a-microservices-app-to-ibm-cloud-code-engine/)<br/>
 [Tutorial Library for Code Engine](https://cloud.ibm.com/docs?tab=tutorials&tags=codeengine&page=1&pageSize=20)<br/>
+[Tutorial: Text Analysis with IBM Cloud Code Engine](https://cloud.ibm.com/docs/solution-tutorials?topic=solution-tutorials-text-analysis-code-engine)<br/>
 [Code Engine Examples - Application, Jobs](https://github.com/IBM/CodeEngine)
 
 ## Videos
