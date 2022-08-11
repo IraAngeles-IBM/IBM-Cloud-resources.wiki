@@ -18,4 +18,4 @@
 
 ## Getting help
 
-[Slack #code-engine](https://ibm-cloud-success.slack.com/archives/C014051FRCG)
+[Slack: #code-engine](https://ibm-cloud-success.slack.com/archives/C014051FRCG)<br/>
