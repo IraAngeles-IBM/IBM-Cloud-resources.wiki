@@ -17,6 +17,4 @@
 [Intro to IBM Cloud Code Engine](https://youtu.be/ZIP8uU3fPE4)<br/>
 [KubeCon: What Happened to the Promise of Cloud Computing?](https://www.youtube.com/watch?v=koCNZabbt6Q)
 
-## Getting help
 
-[Slack: #code-engine](https://ibm-cloud-success.slack.com/archives/C014051FRCG)<br/>
